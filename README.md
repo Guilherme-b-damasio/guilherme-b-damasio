@@ -38,7 +38,7 @@ What I care about: clear boundaries, tests that mean something, observability be
 
 `Python` · `Claude API` · `MCP` · `BM25` · `sentence-transformers` · `pytest`
 
-### What I've Built
+### What I've Built -
 
 #### DevDek — a collectible card game built on the Joinville tech scene
 
